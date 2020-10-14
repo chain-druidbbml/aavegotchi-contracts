@@ -8,8 +8,8 @@
 // const { ethers } = require('ethers')
 // import { ethers } from 'ethers'
 
-// const diamond = require('diamond-util')
-const diamond = require('./index.js')
+const diamond = require('diamond-util')
+// const diamond = require('./index.js')
 
 // const diamond = require('./diamond-util.js')
 
@@ -26,11 +26,29 @@ async function main () {
 
   // kovan
   const aavegotchiDiamondAddress = '0xF70406a9a17d8262E6de256D51cAF58Af8BBa8A2'
+  // Function: 0x3878bcdc portalAavegotchisSVG(uint256)
+  // const diamondLoupeFacet = await ethers.getContractAt('DiamondLoupeFacet', aavegotchiDiamondAddress)
+  // console.log(await diamondLoupeFacet.facets())
+  // const ownershipFacet = await ethers.getContractAt('OwnershipFacet', aavegotchiDiamondAddress)
+  // console.log(await ownershipFacet.owner())
 
   // mainnet
   // const ghstContractAddress = '0x3F382DbD960E3a9bbCeaE22651E88158d2791550'
 
   // eslint-disable-next-line no-unused-vars
+  //   await diamond.upgrade({
+  //     diamondAddress: aavegotchiDiamondAddress,
+  //     diamondCut: [
+  //       [
+  //         'AavegotchiFacet',
+  //         diamond.FacetCutAction.Replace,
+  //         [
+  //           'portalAavegotchisSVG(uint256)'
+  //         ]
+  //       ]
+  //     ],
+  //     txArgs: { gasLimit: 500000 }
+  //   })
   await diamond.upgrade({
     diamondAddress: aavegotchiDiamondAddress,
     diamondCut: [
@@ -48,7 +66,8 @@ async function main () {
           'portalAavegotchisSVG(uint256)'
         ]
       ]
-    ]
+    ],
+    txArgs: { gasLimit: 500000 }
   })
 }
 
