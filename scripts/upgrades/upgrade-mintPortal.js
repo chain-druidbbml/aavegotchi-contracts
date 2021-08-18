@@ -52,7 +52,7 @@ async function main() {
     getSelector("function mintPortals(address _to, uint256 _amount) external"),
   ];
 
-  let existingShopFuncs = getSelectors(shopFacet);
+  //let existingShopFuncs = getSelectors(shopFacet);
   for (const selector of newShopFuncs) {
     if (!existingShopFuncs.includes(selector)) {
       throw Error(`Selector ${selector} not found`);
