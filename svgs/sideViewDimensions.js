@@ -45,7 +45,7 @@ let sideViewDimensions = [
     itemId: 3,
     name: "MK2 Grenade",
     side: "back",
-    dimensions: {x:4, y:31, width:8, height:11},
+    dimensions: {x:5, y:31, width:8, height:11},
   },
   {
     itemId: 3,
@@ -200,14 +200,14 @@ let sideViewDimensions = [
   {
     itemId: 9,
     name: "Walkie Talkie",
-    side: "right back",
-    dimensions: {x:54, y:31, width:7, height:15},
+    side: "back",
+    dimensions: {x:3, y:31, width:7, height:15},
   },
   {
     itemId: 9,
     name: "Walkie Talkie",
     side: "right",
-    dimensions: {x:37, y:31, width:3, height:15},
+    dimensions: {x:37, y:31, width:7, height:15},
   },
   {
     itemId: 10,
@@ -297,7 +297,7 @@ let sideViewDimensions = [
     itemId: 12,
     name: "Link Bubbly",
     side: "back",
-    dimensions: {x:1, y:25, width:5, height:19},
+    dimensions: {x:5, y:25, width:5, height:19},
   },
   {
     itemId: 12,
@@ -476,8 +476,8 @@ let sideViewDimensions = [
   {
     itemId: 17,
     name: "Link Cube",
-    side: "right back",
-    dimensions: {x:51, y:17, width:12, height:16},
+    side: "back",
+    dimensions: {x:1, y:31, width:12, height:16},
   },
   {
     itemId: 17,
@@ -572,8 +572,8 @@ let sideViewDimensions = [
   {
     itemId: 20,
     name: "Aave Plush",
-    side: "right back",
-    dimensions: {x:50, y:32, width:13, height:13},
+    side: "back",
+    dimensions: {x:1, y:32, width:13, height:13},
   },
   {
     itemId: 20,
@@ -668,8 +668,8 @@ let sideViewDimensions = [
   {
     itemId: 23,
     name: "Captain Aave Shield",
-    side: "right back",
-    dimensions: {x:41, y:32, width:20, height:20},
+    side: "back",
+    dimensions: {x:3, y:32, width:20, height:20},
   },
   {
     itemId: 23,
@@ -682,21 +682,12 @@ let sideViewDimensions = [
     name: "Thaave Helmet",
     side: "back",
     dimensions: {x:9, y:6, width:46, height:24},
-    "__1": "Total NRG",
-    "__2": "Total AGG",
-    "__3": "Total SPK",
-    "__4": "Total BRN"
   },
   {
     itemId: 24,
     name: "Thaave Helmet",
     side: "left",
     dimensions: {x:20, y:6, width:24, height:24},
-    "": "Aggregate Sum:",
-    "__1": "#REF!",
-    "__2": "#REF!",
-    "__3": "#REF!",
-    "__4": "#REF!"
   },
   {
     itemId: 24,
@@ -749,26 +740,26 @@ let sideViewDimensions = [
   {
     itemId: 26,
     name: "Thaave Hammer",
-    side: "left back",
-    dimensions: {x:0, y:10, width:14, height:14},
+    side: "back",
+    dimensions: {x:0, y:28, width:14, height:14},
   },
   {
     itemId: 26,
     name: "Thaave Hammer",
     side: "left",
-    dimensions: {x:20, y:10, width:12, height:12},
+    dimensions: {x:20, y:29, width:12, height:12},
   },
   {
     itemId: 26,
     name: "Thaave Hammer",
     side: "right back",
-    dimensions: {x:50, y:10, width:14, height:14},
+    dimensions: {x:0, y:28, width:14, height:14},
   },
   {
     itemId: 26,
     name: "Thaave Hammer",
     side: "right",
-    dimensions: {x:32, y:10, width:12, height:12},
+    dimensions: {x:32, y:29, width:12, height:12},
   },
   {
     itemId: 27,
@@ -857,8 +848,8 @@ let sideViewDimensions = [
   {
     itemId: 29,
     name: "REKT Sign",
-    side: "right back",
-    dimensions: {x:47, y:24, width:17, height:23},
+    side: "back",
+    dimensions: {x:0, y:24, width: 12, height:25},
   },
   {
     itemId: 29,
@@ -953,7 +944,7 @@ let sideViewDimensions = [
   {
     itemId: 32,
     name: "Aave Flag",
-    side: "left back",
+    side: "back",
     dimensions: {x:0, y:24, width:12, height:25},
   },
   {
@@ -966,7 +957,7 @@ let sideViewDimensions = [
     itemId: 32,
     name: "Aave Flag",
     side: "right back",
-    dimensions: {x:52, y:24, width:12, height:25},
+    dimensions: {x:0, y:24, width: 12, height:25},
   },
   {
     itemId: 32,
@@ -1068,7 +1059,7 @@ let sideViewDimensions = [
     itemId: 37,
     name: "ETH Tshirt",
     side: "back",
-    dimensions: {x:15, y:33, width:34, height:19},
+    dimensions: {x:12, y:32, width:34, height:19},
   },
   {
     itemId: 37,
@@ -1092,7 +1083,7 @@ let sideViewDimensions = [
     itemId: 37,
     name: "ETH Tshirt",
     side: "left",
-    dimensions: {x:29, y:35, width:4, height:9},
+    dimensions: {x:20, y:33, width:4, height:9},
   },
   {
     itemId: 37,
@@ -1116,19 +1107,19 @@ let sideViewDimensions = [
     itemId: 37,
     name: "ETH Tshirt",
     side: "right",
-    dimensions: {x:31, y:35, width:4, height:9},
+    dimensions: {x:20, y:33, width:4, height:9},
   },
   {
     itemId: 38,
     name: "32 ETH Coin",
     side: "back",
-    dimensions: {x:49, y:31, width:14, height:14},
+    dimensions: {x:1, y:31, width:14, height:14},
   },
   {
     itemId: 38,
     name: "32 ETH Coin",
-    side: "back right",
-    dimensions: {x:37, y:31, width:2, height:14},
+    side: "right",
+    dimensions: {x:38, y:32, width:2, height:14},
   },
   {
     itemId: 39,
