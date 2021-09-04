@@ -13,7 +13,7 @@ const {
 const {
   eyeShapesLeftSvgs,
   eyeShapesRightSvgs,
-} = require("../../svgs/eyeShapes-sides.js");
+} = require("../../svgs/eyeShapesH2-sides.js");
 
 const {
   wearablesLeftSvgs,
