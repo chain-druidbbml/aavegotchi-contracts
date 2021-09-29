@@ -98,24 +98,32 @@ task("grantXP", "Grants XP to Gotchis by addresses")
 
     if (duplicateAddresses.length > 0) {
       console.log(duplicateAddresses);
-      throw Error("Duplicate addresses");
+      // throw Error("Duplicate addresses");
     }
 
-    // console.log("address countd:", addressCounts);
+    console.log("address countd:", addressCounts);
 
-    /*
     let extraXpGiven = 0;
     Object.keys(addressCounts).forEach((address) => {
       const count = addressCounts[address];
 
       if (count > 1) {
-        console.log(`${address} has: ${count}`);
+        const gotchisOwned = data.data.users.find(
+          (obj) => obj.id.toLowerCase() === address.toLowerCase()
+        )?.gotchisOwned;
+
+        if (gotchisOwned) {
+          gotchisOwned.forEach((gotchi) => {
+            console.log(`[[${gotchi.id}], [${(count - 1) * 10}]]`);
+          });
+        }
+
+        // console.log(`${address} has: ${count}`);
         extraXpGiven = extraXpGiven + (count - 1) * 10;
       }
     });
 
     console.log("extra xp given:", extraXpGiven);
-    */
 
     // console.log("duplicate:", duplicateAddresses);
 
