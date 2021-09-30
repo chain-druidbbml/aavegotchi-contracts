@@ -8,6 +8,7 @@ async function verify() {
     contract: address,
     facet: facet,
     directory: "Aavegotchi",
+    apiURL: "https://api.polygonscan.com/api",
   });
 }
 
