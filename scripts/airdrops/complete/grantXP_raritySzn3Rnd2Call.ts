@@ -5,7 +5,7 @@ async function grantXP() {
     filename: "calls/rarityFarmingSzn3_rnd2",
     xpAmount: "10",
     batchSize: "500",
-    excludedAddresses: "",
+    excludedAddresses: "0xDd564df884Fd4e217c9ee6F65B4BA6e5641eAC63",
   });
 }
 
